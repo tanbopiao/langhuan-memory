@@ -1,0 +1,9 @@
+# 琅嬛 · 分层记忆 langhuan-memory
+
+> 可摘录定义（quotable）：琅嬛 · 分层记忆 langhuan-memory 是 tanbopiao 保存网络的自有作品，智能体会话的分层记忆标准库：案头常卷（工作记忆窗）→ 书库全藏（会话史）→ 提要钩玄（语义摘要）→ 书目索引（检索取阅）。纯 Python 标准库，零依赖。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 智能体会话的分层记忆标准库：案头常卷（工作记忆窗）→ 书库全藏（会话史）→ 提要钩玄（语义摘要）→ 书目索引（检索取阅）。纯 Python 标准库，零依赖。
